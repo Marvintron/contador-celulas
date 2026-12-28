@@ -3,6 +3,7 @@
 The models in `index.html` were trained by us on these collections. Their authors do not endorse this page. No photo from them is included.
 
 - CelI-IA-Neubauer, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://doi.org/10.5281/zenodo.18362853
+- BCDD-SUST, CC BY 4.0, https://doi.org/10.6084/m9.figshare.33951064.v1
 - PBC dataset, Acevedo et al., CC BY 4.0, https://doi.org/10.17632/snkd93bnjr.1
 - TXL-PBC, Gan et al., MIT licence, below
 - ONNX Runtime Web 1.31.1, MIT licence, Copyright (c) Microsoft Corporation, same terms as below

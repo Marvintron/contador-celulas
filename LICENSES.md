@@ -4,8 +4,10 @@ The models in `index.html` were trained by us on these collections. Their author
 
 - CelI-IA-Neubauer, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://doi.org/10.5281/zenodo.18362853
 - BCDD-SUST, CC BY 4.0, https://doi.org/10.6084/m9.figshare.33951064.v1
+- MLL23, CC BY 4.0, https://doi.org/10.5281/zenodo.14277609
 - PBC dataset, Acevedo et al., CC BY 4.0, https://doi.org/10.17632/snkd93bnjr.1
 - TXL-PBC, Gan et al., MIT licence, below
+- DinoBloom small, Koch et al., Apache License 2.0 ([copy](APACHE-2.0.txt)), https://github.com/marrlab/DinoBloom. Changed by us: trained further on the PBC, BCDD-SUST and MLL23 collections to name white cells, and shrunk to 8 bits
 - ONNX Runtime Web 1.31.1, MIT licence, Copyright (c) Microsoft Corporation, same terms as below
 
 ## MIT licence (TXL-PBC)
